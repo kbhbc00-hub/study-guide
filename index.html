@@ -46,7 +46,7 @@ a{color:inherit}
       <div class="arrow" aria-hidden="true">→</div>
       <div class="step s2"><b>2순위 · 이어서</b><h3>과거 기출 빈출 문제</h3><p>CBT 사이트에서 별 3개 → 별 2개 문제<br>자주 나오는 문제부터 익히기</p></div>
       <div class="arrow" aria-hidden="true">→</div>
-      <div class="step s2"><b>3순위 · 마무리</b><h3>랜덤 모의고사</h3><p>실전처럼 60문제 풀기<br>60점 이상 꾸준히 나오는지 확인</p></div>
+      <div class="step s2"><b>3순위 · 마무리</b><h3>랜덤 모의고사</h3><p>여러 번 반복해서 풀기<br>틀린 문제는 해설 보고 다시 풀기</p></div>
     </div>
   </div>
 </header>
@@ -118,10 +118,10 @@ a{color:inherit}
     <div class="head"><div class="num b">3</div><h2>랜덤 모의고사로 마무리</h2><span>같은 CBT 사이트 · 실전 연습</span></div>
     <p class="lead">빈출 문제를 익힌 뒤, <strong>과거 기출을 무작위로 출제하는 모의고사</strong>로 실전에 대비합니다.</p>
     <ul class="list">
-      <li><strong>실전처럼 풀기</strong>시간 안에 60문제를 풀고 점수를 확인합니다. 합격 기준은 60점 이상입니다.</li>
+      <li><strong>여러 번 반복해서 풀기</strong>랜덤 모의고사는 풀 때마다 문제가 바뀝니다. 한 번에 그치지 말고 하루 2회 이상 풀어 다양한 문제를 접합니다. 합격 기준은 60점 이상입니다.</li>
       <li><strong>새로운 유형 익히기</strong>앞 단계에서 보지 못한 다양한 문제 유형에 익숙해지도록 합니다.</li>
-      <li><strong>틀린 문제 복습</strong>틀린 문제는 정답과 해설을 확인하고 반복해서 학습합니다.</li>
-      <li><strong>목표</strong>모의고사에서 60점 이상이 꾸준히 나오면 시험 볼 준비가 된 것입니다.</li>
+      <li><strong>오답은 그날 바로 정리</strong>모의고사가 끝나면 틀린 문제의 해설을 확인하고, 다시 풀어서 맞힐 때까지 복습합니다.</li>
+      <li><strong>목표</strong>여러 번 풀어도 60점 이상이 꾸준히 나오면 시험 볼 준비가 된 것입니다. 70점 이상이면 더 안심할 수 있습니다.</li>
     </ul>
   </div>
 </section>
@@ -145,9 +145,9 @@ footer{color:var(--sub);font-size:14px;padding:0 0 40px}
       <div class="cmp">
         <div><small>최신 기출 (1순위)</small><b>해설로 개념 이해가 우선</b></div>
         <div><small>과거 기출 빈출 (2순위)</small><b>별 3개 → 별 2개 순서로 익히기</b></div>
-        <div><small>랜덤 모의고사 (3순위)</small><b>실전 연습, 60점 이상 꾸준히</b></div>
+        <div><small>랜덤 모의고사 (3순위)</small><b>여러 번 풀고 오답까지 확실히</b></div>
       </div>
-      <p>최신 기출문제는 문제와 정답만 외우지 말고, 해설을 통한 개념 이해를 먼저 합니다. 과거 기출은 자주 나온 문제(별 3개 → 별 2개)부터 익히고, 마지막으로 랜덤 모의고사로 실전 감각과 다양한 문제 유형을 익힙니다.</p>
+      <p>최신 기출문제는 문제와 정답만 외우지 말고, 해설을 통한 개념 이해를 먼저 합니다. 과거 기출은 자주 나온 문제(별 3개 → 별 2개)부터 익히고, 마지막으로 랜덤 모의고사를 여러 번 풀어 실전 감각을 익히고, 틀린 문제는 해설을 보고 다시 풀어 확실히 정리합니다.</p>
       <p>세 단계 학습을 꾸준히 이어 가서 기능사 필기시험에 충분히 대비하기 바랍니다.</p>
     </div>
   </div>
@@ -191,8 +191,8 @@ for(let i=0;i<10;i++){const y=Y[Math.floor(i/2)],r=i%2?'3·4':'1·2';D.push(['pa
 Y.forEach(y=>D.push(['pa',[`최신 기출 ${y}년 1~4회 다시 풀기 (2회독)`,'틀린 문제 해설 다시 보기']]));
 Y.forEach(y=>D.push(['pb',[`최신 기출 ${y}년 1~4회 3회독`,'CBT 사이트 별 3개 문제 풀기']]));
 Y.forEach(y=>D.push(['pb',[`최신 기출 ${y}년 1~4회 4회독`,'CBT 사이트 별 2개 문제 풀기']]));
-Y.forEach((y,i)=>D.push(['pc',[`최신 기출 ${y}년 1~4회 5회독 (틀린 문제 중심)`,'CBT 랜덤 모의고사 1회 · 점수 확인 (60점 이상)']]));
-const PH={pa:['최신 기출 1·2회독','1~15일 · 하루 2회분 → 하루 1년치'],pb:['3·4회독 + CBT 빈출 문제','16~25일 · 별 3개 → 별 2개'],pc:['5회독 + 랜덤 모의고사','26~30일 · 실전 점검']};
+Y.forEach((y,i)=>D.push(['pc',[`최신 기출 ${y}년 1~4회 5회독 (틀린 문제 중심)`,'CBT 랜덤 모의고사 풀고 틀린 문제 학습하기']]));
+const PH={pa:['최신 기출 1·2회독','1~15일 · 하루 2회분 → 하루 1년치'],pb:['3·4회독 + CBT 빈출 문제','16~25일 · 별 3개 → 별 2개'],pc:['5회독 + 랜덤 모의고사','26~30일 · 매일 여러 번 풀고 오답까지 확실히']};
 const K='study-guide-checklist-v1';let st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
 let h='',cur='';
